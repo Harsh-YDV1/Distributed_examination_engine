@@ -1,0 +1,5 @@
+package com.exam.api_gateway.security;
+
+public class JwtService {
+
+}

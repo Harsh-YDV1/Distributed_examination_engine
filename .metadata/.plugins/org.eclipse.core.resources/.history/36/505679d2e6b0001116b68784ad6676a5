@@ -1,0 +1,5 @@
+package com.exam.auth_service.service;
+
+public class SecurityConfig {
+
+}

@@ -1,0 +1,5 @@
+package com.exam.question_service.repository;
+
+public class QuestionRepository {
+
+}

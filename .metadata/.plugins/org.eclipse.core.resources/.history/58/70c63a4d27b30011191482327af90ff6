@@ -1,0 +1,5 @@
+package com.exam.question_service.controller.entity;
+
+public class Question {
+
+}

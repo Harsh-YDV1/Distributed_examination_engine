@@ -1,0 +1,5 @@
+package com.exam.question_service.controller;
+
+public class QuestionController {
+
+}

@@ -1,0 +1,5 @@
+package com.exam.auth_service.repository;
+
+public class UserRepository {
+
+}

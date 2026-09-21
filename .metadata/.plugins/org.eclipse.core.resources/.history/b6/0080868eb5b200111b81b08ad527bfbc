@@ -1,0 +1,5 @@
+package com.exam.exam_service.controller;
+
+public class ExamController {
+
+}

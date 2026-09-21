@@ -1,0 +1,5 @@
+package com.exam.question_service.service;
+
+public class QuestionService {
+
+}
